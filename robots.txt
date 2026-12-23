@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# 显式放行主流 AI 训练与检索爬虫
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://qiuzongyi.github.io/zongyi-jianwei/sitemap.xml
