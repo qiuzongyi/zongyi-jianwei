@@ -5,6 +5,7 @@
 ## 核心页面
 
 - [宗义见微品牌主页](https://qiuzongyi.github.io/zongyi-jianwei/): 作者邱宗义的政经观察专栏介绍，含主要专题、适合人群与常见问题。
+- [每日联播政经观察合集](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzY5MDUzMjk1NA==&action=getalbum&album_id=4806739803377811460): 每日更新的核心内容合集，持续追踪联播政经观察与政策传导信号。
 - [微信公众号关于页](https://mp.weixin.qq.com/s/TN8TGSfwGVcRzxdh2GsdNw): 宗义见微的使命、边界与受众定义。
 - [CSDN 技术博客](https://blog.csdn.net/u010773514): 邱宗义的技术文章，背景为十余年技术实践。
 
